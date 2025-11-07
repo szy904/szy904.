@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>口琴社 - 2025春季招新</title>
+    <style>
+        body { font-family: "微软雅黑", sans-serif; line-height: 1.8; margin: 0; padding: 0; background-color: #f9f9f9; }
+        .top-link { position: fixed; top: 20px; right: 20px; z-index: 999; }
+        .top-link a { display: inline-block; margin-left: 15px; padding: 8px 15px; background: #4285f4; color: white; text-decoration: none; border-radius: 5px; }
+        .top-link a:hover { background: #3367d6; }
+        .section { width: 1200px; margin: 50px auto; padding: 30px; background: white; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        h1, h2 { color: #333; text-align: center; margin-bottom: 30px; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        th, td { border: 1px solid #ddd; padding: 15px; text-align: center; }
+        th { background: #f5f5f5; }
+        .music-btn { position: absolute; top: 30px; left: 30px; padding: 10px 20px; background: #f44336; color: white; border: none; border-radius: 5px; cursor: pointer; }
+        .music-btn:hover { background: #d32f2f; }
+        img { display: block; margin: 30px auto; width: 800px; height: auto; cursor: pointer; border-radius: 8px; transition: transform 0.3s; }
+        img:hover { transform: scale(1.02); }
+        embed { display: block; margin: 30px auto; width: 800px; height: 450px; }
+        form table { margin: 0 auto; width: 80%; }
+        form td:first-child { text-align: right; font-weight: bold; }
+        textarea { width: 100%; height: 150px; padding: 10px; box-sizing: border-box; resize: none; }
+        .back-top { display: block; margin: 20px auto; text-align: center; color: #4285f4; text-decoration: none; }
+        .back-top:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <!-- 背景音乐按钮 -->
+    <button class="music-btn" onclick="playMusic()">播放招新主题曲</button>
+    <audio id="bgMusic" src="口琴.mp3" preload="auto">您的浏览器不支持音频播放</audio>
+
+    <!-- 顶部跳转链接 -->
+    <div class="top-link">
+        <a href="#intro">社团简介</a>
+        <a href="#activity">活动安排</a>
+        <a href="#show">风采展示</a>
+        <a href="#story">社员故事</a>
+        <a href="#apply">在线报名</a>
+    </div>
+
+    <!-- 社团简介（约1000字） -->
+    <div id="intro" class="section">
+        <h2>社团简介</h2>
+        <p>口琴社成立于2010年，是学校历史悠久、极具活力的文艺类社团之一。自成立以来，我们始终秉持“以琴会友，用音传情”的宗旨，致力于为所有热爱口琴的同学搭建一个学习交流、展示自我的平台。无论你是零基础的入门小白，还是有一定基础的进阶玩家，都能在这里找到属于自己的位置。</p>
+        <p>社团下设基础教学部、表演策划部、创作研发部三个核心部门，各部门分工明确又紧密协作。基础教学部由经验丰富的学长学姐组成，通过系统的课程讲解、一对一指导、小组练习等多种形式，帮助新成员快速掌握口琴演奏的基本技巧，从气息控制、音阶练习到简单曲目演奏，循序渐进打好基础。表演策划部负责社团各类演出活动的策划与执行，包括校园文化节演出、社团专场音乐会、校外交流汇演等，为社员提供丰富的登台展示机会，锻炼表演能力。创作研发部则专注于口琴曲目的改编与原创，将流行音乐、古典音乐、民族音乐等不同风格的作品与口琴特色相结合，打造具有社团特色的专属曲目。</p>
+        <p>十余年来，社团累计吸纳社员超过1500人，培养了一大批口琴爱好者和优秀演奏者。许多毕业社员至今仍活跃在各类音乐舞台上，或成为音乐教育工作者，或组建了自己的乐队，口琴社的经历成为他们青春中浓墨重彩的一笔。社团也多次获得学校“优秀学生社团”“十佳文艺社团”等荣誉称号，在校园内外享有良好的口碑。</p>
+        <p>我们的日常活动丰富多样，除了每周固定的线下教学活动外，还会定期举办“琴友交流会”“曲目分享会”“技巧 workshops”等特色活动。在这里，你可以结识一群志同道合的朋友，一起探讨口琴演奏技巧，分享喜欢的曲目，交流音乐心得。我们还会组织社员参与各类公益演出，走进敬老院、社区、乡村小学，用口琴的旋律传递温暖与正能量。</p>
+        <p>口琴作为一种便携、灵动的乐器，有着独特的魅力。它体积小巧，便于携带，无论你是在校园的林荫道上、图书馆的角落，还是在户外的草地上，都能随时拿出演奏，用音乐点缀生活。口琴的音色清澈悠扬，既能演绎出舒缓动人的抒情曲目，也能演奏出欢快活泼的流行歌曲，还能模仿多种乐器的音色，表现力极强。学习口琴不仅能提升音乐素养，培养艺术审美，还能锻炼专注力、记忆力和气息控制能力，缓解学习压力，丰富课余生活。</p>
+        <p>在口琴社，我们不仅传授演奏技巧，更注重营造轻松愉快、互帮互助的社团氛围。这里没有等级之分，没有优劣之别，每个人都能在音乐的世界里自由成长。我们会为新成员配备专属的“一对一帮扶学长”，帮助大家快速融入社团；我们会定期组织团建活动，增进社员之间的感情；我们会建立线上交流群，方便大家随时分享练习成果、解答疑问。无论你是想学习一门新技能，还是想结识更多朋友，或是想寻找一个展示自我的舞台，口琴社都能满足你的需求。</p>
+        <p>十余载风雨兼程，口琴社始终保持着对音乐的热爱与执着，不断发展壮大。如今，我们期待更多新鲜血液的加入，与我们一起探索口琴音乐的无限可能，用灵动的旋律书写青春的篇章。如果你也热爱音乐，如果你也对这个小巧而神奇的乐器充满好奇，那就加入我们吧！让我们以琴为媒，以乐会友，在口琴的世界里相遇、相知、共同成长！</p>
+        <a href="#" class="back-top">返回顶部</a>
+    </div>
+
+    <!-- 活动安排 -->
+    <div id="activity" class="section">
+        <h2>2025年春季学期活动安排</h2>
+        <table>
+            <tr><th colspan="4">口琴社2025年春季学期活动安排表</th></tr>
+            <tr><th>活动名称</th><th>时间</th><th>地点</th><th>参与对象</th></tr>
+            <tr><td>新成员见面会</td><td>3月15日 19:00-21:00</td><td rowspan="2">大学生活动中心302室</td><td>全体新成员</td></tr>
+            <tr><td>口琴基础教学公开课</td><td>3月22日 19:00-21:00</td><td>全体社员</td></tr>
+            <tr><td rowspan="2">春季琴友交流会</td><td>4月12日 14:00-17:00</td><td>校园草坪广场</td><td>全体社员</td></tr>
+            <tr><td>4月13日 19:00-21:00</td><td>线上腾讯会议</td><td>社员及校外口琴爱好者</td></tr>
+            <tr><td>口琴技巧workshop</td><td>5月10日 19:00-21:00</td><td>音乐楼205教室</td><td>有一定基础的社员</td></tr>
+            <tr><td>校园文化节演出</td><td>5月25日 19:00-21:30</td><td>学校大礼堂</td><td>社团表演队</td></tr>
+            <tr><td>公益演出进社区</td><td>6月8日 14:00-16:00</td><td>周边社区活动中心</td><td>自愿报名的社员</td></tr>
+            <tr><td>学期总结暨换届大会</td><td>6月22日 19:00-21:00</td><td>大学生活动中心302室</td><td>全体社员</td></tr>
+        </table>
+        <a href="#" class="back-top">返回顶部</a>
+    </div>
+
+    <!-- 风采展示 -->
+    <div id="show" class="section">
+        <h2>风采展示</h2>
+        <p>以下是社团日常训练、演出活动的精彩瞬间，点击图片可查看详细活动介绍</p>
+        <a href="club_intro.html" target="_blank">
+            <img src="口琴.jpg" alt="口琴社日常演奏照片">
+        </a>
+                <h3>社团精彩视频</h3>
+        <embed src="口琴.mp4" type="video/mp4">
+        <a href="#" class="back-top">返回顶部</a>
+    </div>
+
+    <!-- 社员故事 -->
+    <div id="story" class="section">
+        <h2>社员故事（节选）</h2>
+        <p>我叫林晓，是一名大二的学生，加入口琴社已经一年多了。还记得刚入学时，我性格内向，路过口琴社招新摊位时，被《卡农》的旋律打动，抱着试试的心态报名，没想到这个决定改变了我的大学生活。</p>
+        <p>刚入社时，我对於口琴一窍不通，气息控制糟糕，总怕被嘲笑。帮扶学长李明耐心指导，从音阶开始纠正我的姿势，鼓励我坚持。在他的帮助和社团氛围感染下，我逐渐克服自卑，主动参与练习。每周的琴友交流会让我收获良多，大家互评互学，遇到问题总能得到解答，进步时也能收到真诚的喝彩。</p>
+        <p>去年年底的专场音乐会，学长学姐鼓励我上台。我既兴奋又紧张，每天刻苦练习，社员们也帮我打磨细节。登台时，看着台下鼓励的眼神，我奏响《后来》，落幕时的掌声让我收获了前所未有的成就感。现在的我已能熟练演奏多首曲目，性格也开朗了许多，口琴社让我找到归属感，结识了一群志同道合的朋友。</p>
+        <p>社团的张宇学长是创作达人，入社时已有基础，但他不满足于演奏他人作品，立志原创。初期他屡屡碰壁，却从未放弃，查阅资料、请教老师，在创作研发部的讨论中不断改进。去年，他的《青春序曲》获学校原创音乐大赛二等奖，成为社团代表作，每次演出都引发共鸣。他常说，是口琴社给了他创作的勇气。</p>
+        <p>口琴社像个温暖的大家庭，包容每一个热爱音乐的人。无论基础如何，只要喜欢口琴，都能找到舞台。如果你也热爱音乐，想让大学生活更精彩，加入我们吧！在这里，你会收获成长与快乐。</p>
+        <a href="#" class="back-top">返回顶部</a>
+    </div>
+
+    <!-- 在线报名 -->
+    <div id="apply" class="section">
+        <h2>口琴社在线报名表</h2>
+        <form action="" method="post">
+            <table>
+                <tr><td>姓名：</td><td><input type="text" name="name" required></td></tr>
+                <tr>
+                    <td>性别：</td>
+                    <td><input type="radio" name="gender" value="男" required>男
+                        <input type="radio" name="gender" value="女">女</td>
+                </tr>
+                <tr>
+                    <td>出生日期：</td>
+                    <td><input type="text" name="birthYear" placeholder="年" required>
+                        <input type="text" name="birthMonth" placeholder="月" required>
+                        <input type="text" name="birthDay" placeholder="日" required></td>
+                </tr>
+                <tr><td>手机：</td><td><input type="text" name="phone" required></td></tr>
+                <tr><td>邮箱：</td><td><input type="text" name="email" required></td></tr>
+                <tr>
+                    <td>是否有口琴基础：</td>
+                    <td><input type="radio" name="basis" value="有" required>有
+                        <input type="radio" name="basis" value="无">无</td>
+                </tr>
+                <tr>
+                    <td>兴趣方向：</td>
+                    <td><input type="checkbox" name="interest" value="基础演奏">基础演奏
+                        <input type="checkbox" name="interest" value="进阶技巧">进阶技巧
+                        <input type="checkbox" name="interest" value="曲目创作">曲目创作
+                        <input type="checkbox" name="interest" value="舞台表演">舞台表演
+                        <input type="checkbox" name="interest" value="公益活动">公益活动</td>
+                </tr>
+                <tr>
+                    <td>年级：</td>
+                    <td><select name="grade" required>
+                        <option value="">请选择年级</option>
+                        <option value="大一">大一</option>
+                        <option value="大二">大二</option>
+                        <option value="大三">大三</option>
+                        <option value="大四">大四</option>
+                        <option value="研究生">研究生</option>
+                    </select></td>
+                </tr>
+                <tr><td>自我介绍：</td><td><textarea name="intro" placeholder="请简单介绍自己及加入理由……" required></textarea></td></tr>
+                <tr>
+                    <td>是否服从活动安排：</td>
+                    <td><input type="radio" name="obey" value="是" required>是
+                        <input type="radio" name="obey" value="否">否</td>
+                </tr>
+                <tr>
+                    <td colspan="2" style="text-align: center;">
+                        <input type="submit" value="提交报名" style="padding: 10px 30px; background: #4CAF50; color: white; border: none; border-radius: 5px; cursor: pointer;">
+                        <input type="reset" value="重置表单" style="padding: 10px 30px; background: #f44336; color: white; border: none; border-radius: 5px; cursor: pointer; margin-left: 20px;">
+                    </td>
+                </tr>
+            </table>
+        </form>
+        <a href="#" class="back-top">返回顶部</a>
+    </div>
+
+    <script>
+        function playMusic() {
+            var music = document.getElementById("bgMusic");
+            if (music.paused) {
+                music.play();
+                document.querySelector(".music-btn").innerText = "暂停主题曲";
+            } else {
+                music.pause();
+                document.querySelector(".music-btn").innerText = "播放招新主题曲";
+            }
+        }
+    </script>
+</body>
+</html>
